@@ -85,7 +85,7 @@ The main goal of this project is to build a strong understanding of **FastAPI an
 
 🚧 This project is under development as I continue learning and practicing FastAPI.
 
-## 👨‍💻 Author
+## 👨‍💻 Yash
 
 **Your Name**
 
